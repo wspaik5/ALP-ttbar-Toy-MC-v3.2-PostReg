@@ -1,0 +1,11 @@
+ID,Tier,Description,Criterion,Status
+G1,Gate,mu=0 closure with v3.1,per-seed exact; mean R_UL(0) = 1.0374,PASS
+P1,Core,Full-tag UL proxy degrades,D_full(200) > 1,CONFIRMED
+P2,Core,lambda_pos UL proxy also degrades,D_pos(200) > 1,CONFIRMED
+P3,Core,Full tag degrades faster,D_full(200) - D_pos(200) > 0.01,REFUTED
+P4,Secondary,R_UL non-increasing in mu,R_UL(0)>=R_UL(50)>=R_UL(100)>=R_UL(200),REFUTED
+P5,Secondary,P3 insensitive to strength,P3 criterion at s=0.5 and s=2,REFUTED
+P6,Diagnostic,Removal sets remain distinct,overlap(200) < 10%,CONFIRMED
+P7,Diagnostic,A1 signal persists,Dchi2_z ratio(200) > 2.0,CONFIRMED
+P8,Diagnostic,Crossover at strongest PU,"R_UL(200, s=2) < 1",REFUTED
+OVERALL,,Overall verdict (Section 5.2),,NOT SUPPORTED
